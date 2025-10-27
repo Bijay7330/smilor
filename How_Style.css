@@ -1,0 +1,232 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/*----- Navbar Section ------*/
+
+.navbar .container-fluid {
+  padding: 0 100px;
+}
+
+a.navbar-brand {
+  font-size: 24px;
+  font-weight: 500;
+  color: #000000;
+}
+
+a.nav-link {
+  font-size: 14px;
+}
+
+a.nav-link:hover {
+  color: #000000;
+  border-bottom: 1px solid #000000;
+}
+
+.ri-user-line,
+.ri-shopping-cart-2-line {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/*------ Header Section ------*/
+
+header .container-fluid {
+  padding: 100px;
+  height:70vh;
+  background-color: #EEEEEE;
+  background-image: url("./How It Works Image/h1.png");
+  background-size: 50%;
+  background-repeat: no-repeat;
+  background-position: top right;
+  border-radius:30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.header-title {
+  font-size:60px;
+}
+
+/*======== Main section ==========*/
+
+/*------- Product section -------*/
+.product .container-fluid {
+  background-color: #faf8f4;
+  padding: 50px 200px;
+}
+
+.product-title {
+  color:#2d3e2f;
+  font-weight: 300;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+div.product-upper{
+  height:300px;
+  border-radius:10px ;
+  transition:all 0.3s ;
+  cursor: pointer;
+}
+
+div.product-upper:hover{
+   transform:scale(1.02) ;
+}
+
+.product-upper img{
+  width:100% ;
+  height:100% ;
+  border-radius:10px ;
+}
+
+div.product-lower{
+  padding:10px ;
+}
+
+.product-lower .number{
+  font-size:60px ;
+  color: #2d3e2f21;
+  font-weight:700 ;
+  line-height:1 ;
+}
+
+.pro-title{
+  margin-bottom:15px ;
+  font-size:13px ;
+  color: #000000;
+}
+
+.pro-para{
+  font-size:13px ;
+  color: #0000008f;
+}
+
+.lower-wrap{
+  position: relative;
+  z-index:2 ;
+  top:-40px;
+}
+
+button.product-btn {
+  color: #ffffff;
+  background-color: #2d3e2f;
+  border: none;
+  font-size:14px ;
+  width: 230px;
+  height:50px;
+  border-radius:50px ;
+  margin:0 auto ;
+  transition:all 0.3s ;
+  margin-top:30px ;
+}
+
+button.product-btn:hover{
+  color: #2d3e2f;
+  background-color:transparent ;
+  border:1px solid #2d3e2f ; 
+}
+
+/*----- Subscribe Section -----*/
+
+.subscribe .container-fluid .row {
+  background-color: #faf8f4;
+  padding: 100px 100px;
+}
+
+.subs-title {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.subs-para {
+  font-size: 14px;
+  color: #000000a3;
+}
+
+input {
+  background-color: #faf8f4;
+  height: 50px;
+  width: 100%;
+  border-radius: 30px;
+  border: 1px solid #0000003a;
+  font-size: 13px;
+  padding-left: 30px;
+}
+
+.subs-btn {
+  font-size: 12px;
+  height: 40px;
+  width: 100%;
+  background-color: #2d3e2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  transition:all 0.3s ;
+}
+
+.subs-btn:hover {
+  color: #2d3e2f;
+  background-color: transparent;
+  border: 1px solid #2d3e2f;
+}
+
+/*------ Footer section ------*/
+
+footer .container-fluid {
+  background-color: #000000;
+  padding: 0 100px;
+}
+
+#footer-upper {
+  padding: 50px 0;
+  border-bottom: 1px solid #ffffff41;
+}
+
+#footer-upper .footer-items .footer-title {
+  color: #ffffff;
+  font-size: 40px;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.footer-header {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.footer-para {
+  color: #ffffff99;
+  font-size: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.footer-para:hover {
+  color: #ffffff;
+}
+
+.footer-items .footer-icon .fa-brands {
+  color: #ffffffa7;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.footer-items .footer-icon .fa-brands:hover {
+  color: #ffffff;
+}
+
+#footer-lower {
+  padding: 10px 0;
+}
+
+#footer-lower p {
+  color: #ffffffa1;
+  text-align: center;
+  font-size: 12px;
+}

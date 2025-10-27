@@ -1,0 +1,320 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/*----- Navbar Section ------*/
+
+.navbar .container-fluid {
+  padding: 0 100px;
+}
+
+a.navbar-brand {
+  font-size: 24px;
+  font-weight: 500;
+  color: #000000;
+}
+
+a.nav-link {
+  font-size: 14px;
+}
+
+a.nav-link:hover {
+  color: #000000;
+  border-bottom: 1px solid #000000;
+}
+
+.ri-user-line,
+.ri-shopping-cart-2-line {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/*------ Header Section ------*/
+
+header {
+  height: 70vh;
+  background-color: #eeeeee;
+  background-image: url("./About_Us_Image/About_us_header.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top right;
+  border-radius: 30px;
+  display: flex;
+  position: relative;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    270deg,
+    rgba(250, 248, 244, 0) 19.09%,
+    #faf8f4b2 100%
+  );
+}
+
+header .container-fluid {
+  padding: 100px;
+  height: 70vh;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.header-title {
+  font-size: 50px;
+  font-weight: 300;
+}
+
+/*======== Main section ==========*/
+/*------ Who we are section -----*/
+.who-we-are .container-fluid .row {
+  padding: 100px 200px;
+}
+
+.who-we-are-title {
+  font-size: 40px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.who-we-are-para {
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  color: #0000009f;
+}
+
+.who-we-are-btn {
+  width: 120px;
+  height: 40px;
+  background-color: transparent;
+  border: 1px solid #000000;
+  border-radius: 30px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.who-we-are-btn:hover {
+  color: #ffffff;
+  background-color: #000000;
+}
+
+.who-we-are-right {
+  width: 80%;
+  height:100%;
+  background-image: url("./About_Us_Image/Section1.png");
+  background-size: cover;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+/*------ What we stand for section -------*/
+.what-we-stand .container-fluid {
+  padding: 100px 150px;
+  background-color: #faf8f4;
+}
+
+.what-we-stand-title {
+  color: #2d3e2f;
+  font-size: 40px;
+  text-align: center;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.what-we-stand-items {
+  border: 7px solid #dafea4;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.what-we-stand-items:hover {
+  transform: scale(1.02);
+}
+
+.what-we-stand-items .upper {
+  height: 200px;
+  border-radius: 10px;
+}
+
+.what-we-stand-items .upper img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.what-we-stand-items .lower {
+  text-align: center;
+  font-size: 14px;
+  padding: 5px;
+  background-color: #dafea4;
+}
+
+/*------ Why you will love it section -------*/
+
+.love-it .container-fluid{
+   padding:100px 200px ;
+}
+
+.love-it-title{
+  color: #2d3e2f;
+  font-size:40px ;
+  text-align: center;
+  margin-bottom:40px ;
+}
+
+.love-it-left-items{
+  background-color: #A0C7FE;
+  border:3px solid #dafea4 ;
+  padding:20px ;
+  border-radius:10px ;
+  transition:all 0.3s;
+  cursor:pointer;
+}
+
+.love-it-left-items:hover{
+  transform:scale(1.02);
+}
+
+#item-img{
+  width:55px ;
+  margin-bottom:10px ;
+}
+
+.item-title{
+  font-size:15px ;
+  color: #000000;
+  font-weight:500 ;
+  margin-bottom: 10px;
+}
+
+.item-para{
+  font-size:13px ;
+  color: #000000c0;
+  font-weight:300 ;
+  margin-bottom: 10px;
+}
+
+.love-it-right{
+  width:80% ;
+  background-image:url('./About_Us_Image/Section2.png') ;
+  background-size:cover;
+  background-position:right ;
+  height:100% ;
+  border-radius:15px ;
+}
+
+/*----- Subscribe Section -----*/
+
+.subscribe .container-fluid .row {
+  background-color: #faf8f4;
+  padding: 100px 100px;
+}
+
+.subs-title {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.subs-para {
+  font-size: 14px;
+  color: #000000a3;
+}
+
+input {
+  background-color: #faf8f4;
+  height: 50px;
+  width: 100%;
+  border-radius: 30px;
+  border: 1px solid #0000003a;
+  font-size: 13px;
+  padding-left: 30px;
+}
+
+input:focus {
+  outline: none;
+}
+
+.subs-btn {
+  font-size: 12px;
+  height: 40px;
+  width: 100%;
+  background-color: #2d3e2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+
+.subs-btn:hover {
+  color: #2d3e2f;
+  background-color: transparent;
+  border: 1px solid #2d3e2f;
+}
+
+/*------ Footer section ------*/
+
+footer .container-fluid {
+  background-color: #000000;
+  padding: 0 100px;
+}
+
+#footer-upper {
+  padding: 50px 0;
+  border-bottom: 1px solid #ffffff41;
+}
+
+#footer-upper .footer-items .footer-title {
+  color: #ffffff;
+  font-size: 40px;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.footer-header {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.footer-para {
+  color: #ffffff99;
+  font-size: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.footer-para:hover {
+  color: #ffffff;
+}
+
+.footer-items .footer-icon .fa-brands {
+  color: #ffffffa7;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.footer-items .footer-icon .fa-brands:hover {
+  color: #ffffff;
+}
+
+#footer-lower {
+  padding: 10px 0;
+}
+
+#footer-lower p {
+  color: #ffffffa1;
+  text-align: center;
+  font-size: 12px;
+}
